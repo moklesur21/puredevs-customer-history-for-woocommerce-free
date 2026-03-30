@@ -1,0 +1,558 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PureDevs Customer History for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-04 10:23+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.1; php-8.0.30\n"
+"X-Domain: puredevs-customer-history-for-woocommerce"
+
+#. %s: order status label
+#: admin/partials/templates/customer-details.php:55
+#, php-format
+msgid "%s Orders"
+msgstr ""
+
+#: admin/partials/templates/customers.php:25
+#: admin/partials/templates/customers.php:74
+msgid "-- Select One --"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:45
+#: admin/partials/templates/customer-details.php:80
+msgid "Actions"
+msgstr ""
+
+#: admin/partials/templates/customers.php:14
+#: admin/partials/templates/order-history.php:29
+msgid "Advance Search:"
+msgstr ""
+
+#: admin/partials/templates/dashboard/last-orders.php:25
+msgid "Amount"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:459
+msgid "Back"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:99
+msgid "Back to Customer Details"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:100
+#: admin/partials/templates/customer-email.php:200
+msgid "Back to Customer List"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:60
+#: admin/partials/templates/dashboard/last-orders.php:15
+#: admin/partials/templates/dashboard/top-customers.php:18
+#: admin/partials/templates/dashboard/top-selling-products.php:20
+msgid "Click to Expend"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:388
+#: admin/partials/templates/customer-email.php:151
+msgid "Country / Region"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:165
+#: admin/partials/templates/dashboard/top-customers.php:25
+msgid "Customer"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:19
+msgid "Customer Details"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:173
+msgid "Customer Email"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:61
+msgid "Customer email address (read-only)"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:139
+msgid "Customer History"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:108
+msgid "Customer Information"
+msgstr ""
+
+#: admin/partials/templates/customers.php:9
+msgid "Customer List"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:44
+#: admin/partials/templates/dashboard/last-orders.php:24
+msgid "Customer Name"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:157
+#: admin/partials/templates/top-nav.php:22
+msgid "Customers & Users"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:148
+#: admin/class-pd-customer-history-admin.php:149
+#: admin/partials/templates/dashboard.php:14
+#: admin/partials/templates/top-nav.php:15
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:42
+#: admin/partials/templates/customer-details.php:71
+#: admin/partials/templates/dashboard/last-orders.php:22
+msgid "Date"
+msgstr ""
+
+#: admin/partials/templates/order-history.php:36
+msgid "Date :"
+msgstr ""
+
+#: admin/partials/templates/customers.php:170
+msgid "Download"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:425
+#: admin/partials/templates/customer-email.php:183
+msgid "Edit this user"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:234
+#: admin/partials/templates/customer-details.php:369
+#: admin/partials/templates/customer-email.php:138
+msgid "Email"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:49
+msgid "Email Form"
+msgstr ""
+
+#: includes/class-pd-customer-history-email.php:119
+msgid "Email message is required."
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:30
+msgid "Email sent successfully!"
+msgstr ""
+
+#: includes/class-pd-customer-history-email.php:113
+msgid "Email subject is required."
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:71
+msgid "Enter the email subject"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:92
+msgid "Enter your email message"
+msgstr ""
+
+#: admin/partials/templates/customers.php:33
+#: admin/partials/templates/customers.php:82
+msgid "Equal"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:454
+#: admin/partials/templates/customer-email.php:199
+msgid "Error"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:32
+msgid "Failed to send email. Please try again."
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:161
+msgid "Financial Summary"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:64
+msgid "General Settings"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:108
+msgid "Generate weekly reports :"
+msgstr ""
+
+#: admin/partials/templates/customers.php:42
+#: admin/partials/templates/customers.php:91
+msgid "Greater then"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:104
+#: admin/partials/templates/dashboard/last-orders.php:55
+msgid "Guest"
+msgstr ""
+
+#. 1: comma-separated report types, 2: start date, 3: end date
+#: includes/class-pd-customer-history.php:362
+#, php-format
+msgid "Hi! Please check attached weekly reports for %1$s from %2$s to %3$s"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:81
+msgid "Hide users with no orders :"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://puredevs.com/"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://wordpress.org/plugins/puredevs-customer-history-for-woocommerce"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:457
+#: admin/partials/templates/customer-email.php:200
+msgid "I'm sorry, you are not allowed to see this page!"
+msgstr ""
+
+#: includes/class-pd-customer-history-email.php:107
+msgid "Invalid email address for this user."
+msgstr ""
+
+#: includes/class-pd-customer-history-email.php:94
+msgid "Invalid user ID provided."
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"It helps you understand how your customers behave on site. It allows you to "
+"see how many pagesthey have visited, the orders they have completed, the "
+"search term they have used, and many more."
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:74
+msgid "Items"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:45
+msgid "Items & Qty"
+msgstr ""
+
+#: admin/partials/templates/order-history.php:63
+msgid "Last Orders"
+msgstr ""
+
+#: admin/partials/templates/dashboard/last-orders.php:6
+msgid "Latest Orders"
+msgstr ""
+
+#: admin/partials/templates/customers.php:51
+#: admin/partials/templates/customers.php:100
+msgid "Less then"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:77
+msgid "Message:"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:345
+#: admin/partials/templates/customer-email.php:122
+msgid "Name"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:86
+msgid "No"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:150
+msgid "No orders found!"
+msgstr ""
+
+#: admin/partials/templates/customers.php:22
+msgid "No. of orders :"
+msgstr ""
+
+#: includes/class-pd-customer-history.php:119
+msgid "Once Weekly"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:68
+#: admin/partials/templates/plugin-settings.php:120
+msgid "Order"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:180
+#: admin/class-pd-customer-history-admin.php:181
+#: admin/partials/templates/order-history.php:12
+#: admin/partials/templates/top-nav.php:29
+msgid "Order History"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:43
+#: admin/partials/templates/dashboard/last-orders.php:23
+msgid "Order ID"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:40
+#: includes/class-pd-customer-history-customers.php:159
+msgid "Orders"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:43
+#: includes/class-pd-customer-history-customers.php:162
+#: admin/partials/templates/customer-details.php:286
+msgid "Orders average"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:47
+msgid "Payment Method"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:164
+msgid "PD Customer"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:172
+msgid "PD Customer Email"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:138
+msgid "PD Customer History"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:156
+msgid "PD Customers"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:41
+#: admin/partials/templates/customer-details.php:194
+msgid "Pending Orders"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:160
+msgid "Pending orders"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:225
+msgid "Pending Orders Amount"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:323
+msgid "Personal Information"
+msgstr ""
+
+#: includes/class-pd-customer-history.php:385
+msgid "Please download attached files to see full reports"
+msgstr ""
+
+#: admin/partials/templates/dashboard/top-selling-products.php:29
+msgid "Product Name"
+msgstr ""
+
+#: admin/partials/templates/customers.php:121
+msgid "Product Purchased :"
+msgstr ""
+
+#: admin/partials/templates/dashboard/top-selling-products.php:32
+msgid "Purchase Count"
+msgstr ""
+
+#. Author of the plugin
+msgid "PureDevs"
+msgstr ""
+
+#. Name of the plugin
+msgid "PureDevs Customer History for WooCommerce"
+msgstr ""
+
+#: puredevs-customer-history-for-woocommerce.php:45
+msgid ""
+"PureDevs Customer History for WooCommerce is enabled but not effective. In "
+"order to work it requires WooCommerce."
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:161
+msgid "Refund orders"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:42
+#: admin/partials/templates/customer-details.php:240
+msgid "Refunded Orders"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:271
+msgid "Refunded Orders Amount"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:70
+msgid "Results per page :"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:37
+msgid "Role"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:149
+msgid "Save"
+msgstr ""
+
+#: admin/partials/templates/customers.php:154
+#: admin/partials/templates/order-history.php:56
+msgid "Search"
+msgstr ""
+
+#: admin/partials/templates/customers.php:125
+msgid "Search and select a product"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:24
+msgid "Security check failed!"
+msgstr ""
+
+#: admin/partials/templates/order-history.php:41
+msgid "Select Date Range"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:98
+msgid "Send Email"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:44
+msgid "Send Email to Customer"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:137
+msgid "Send weekly reports to :"
+msgstr ""
+
+#: admin/class-pd-customer-history-admin.php:188
+#: admin/class-pd-customer-history-admin.php:189
+#: includes/class-pd-customer-history.php:537
+#: admin/partials/templates/plugin-settings.php:15
+#: admin/partials/templates/top-nav.php:39
+msgid "Settings"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:45
+msgid "Settings Saved"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:48
+#: admin/partials/templates/dashboard/last-orders.php:26
+msgid "Status"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:67
+msgid "Subject:"
+msgstr ""
+
+#: admin/partials/templates/dashboard/top-customers.php:10
+#: admin/partials/templates/dashboard/top-selling-products.php:13
+msgid "Table View"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:57
+msgid "To:"
+msgstr ""
+
+#: admin/partials/templates/dashboard/top-customers.php:6
+msgid "Top Customers"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:128
+msgid "Top customers"
+msgstr ""
+
+#: admin/partials/templates/dashboard/top-selling-products.php:7
+msgid "Top Selling Products by This Month"
+msgstr ""
+
+#: includes/class-pd-customer-order-history.php:46
+#: admin/partials/templates/customer-details.php:77
+msgid "Total"
+msgstr ""
+
+#: admin/partials/templates/dashboard/top-customers.php:26
+msgid "Total Amount"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:168
+#: admin/partials/templates/dashboard/top-customers.php:27
+msgid "Total Orders"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:44
+msgid "Total Spending"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:307
+msgid "Total Spent"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:163
+msgid "Total spent"
+msgstr ""
+
+#: admin/partials/templates/customers.php:71
+msgid "Total Spent :"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:36
+msgid "User"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:333
+#: admin/partials/templates/customer-email.php:114
+msgid "User ID"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:157
+msgid "User name"
+msgstr ""
+
+#: includes/class-pd-customer-history-email.php:101
+msgid "User not found."
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:158
+msgid "User role"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:357
+#: admin/partials/templates/customer-email.php:130
+msgid "Username"
+msgstr ""
+
+#: includes/class-pd-customer-history-customers.php:234
+#: admin/partials/templates/customer-details.php:122
+msgid "View"
+msgstr ""
+
+#: admin/partials/templates/dashboard/last-orders.php:11
+#: admin/partials/templates/dashboard/top-customers.php:14
+msgid "View All"
+msgstr ""
+
+#: admin/partials/templates/customer-email.php:178
+msgid "View Customer Details"
+msgstr ""
+
+#: admin/partials/templates/customer-details.php:404
+#: admin/partials/templates/customer-email.php:165
+msgid "Website"
+msgstr ""
+
+#. Email subject for weekly reports
+#: includes/class-pd-customer-history.php:360
+#: admin/partials/templates/plugin-settings.php:102
+msgid "Weekly reports"
+msgstr ""
+
+#: admin/partials/templates/plugin-settings.php:91
+msgid "Yes"
+msgstr ""
